@@ -1,18 +1,9 @@
-# Welcome to React Router!
+# Welcome to Showcaser
 
-A modern, production-ready template for building full-stack React applications using React Router.
+Showcaser as the name implies is a web app for showcasing projects and blogging.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
-
-## Features
-
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+Home Page
+<img width="1915" height="869" alt="home page" src="https://github.com/user-attachments/assets/0b709636-7afb-4909-b373-e66e97541e79" />
 
 ## Getting Started
 
